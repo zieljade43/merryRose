@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | BOHOL RC GUMZ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .destination-hero {
+            min-height: 350px;
+            background:
+                linear-gradient(rgba(15, 55, 80, .6), rgba(15, 55, 80, .6)),
+                url("https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .destination-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .destination-section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .destination-section h2 {
+            color: #164863;
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .destination-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, .09);
+            text-align: left;
+            transition: transform .3s ease;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .destination-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .destination-info {
+            padding: 22px;
+        }
+
+        .destination-info h3 {
+            color: #164863;
+            margin-bottom: 10px;
+        }
+
+        .destination-info p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .destination-info .btn {
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .travel-cta {
+            background: #eaf8fc;
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .travel-cta h2 {
+            color: #164863;
+            margin-bottom: 15px;
+        }
+
+        .travel-cta p {
+            color: #555;
+            margin-bottom: 22px;
+        }
+
+        @media (max-width: 900px) {
+            .destination-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .destination-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .destination-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html" class="logo">BOHOL RC GUMZ<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="destination-hero">
+        <div>
+            <h1>Explore Beautiful Bohol</h1>
+            <p>Discover amazing places and unforgettable adventures.</p>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="destination-section">
+        <h2>Popular Destinations in Bohol</h2>
+        <p class="section-description">
+            Explore some of the most beautiful and famous places in Bohol.
+        </p>
+
+        <div class="destination-grid">
+
+            <!-- Chocolate Hills -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80"
+                    alt="Chocolate Hills landscape">
+
+                <div class="destination-info">
+                    <h3>Chocolate Hills</h3>
+                    <p>
+                        Visit Bohol's famous geological attraction featuring
+                        hundreds of beautiful cone-shaped hills.
+                    </p>
+                    <a href="booking.html" class="btn">Plan Your Trip</a>
+                </div>
+            </div>
+
+            <!-- Panglao Island -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+                    alt="Beautiful tropical beach">
+
+                <div class="destination-info">
+                    <h3>Panglao Island</h3>
+                    <p>
+                        Enjoy beautiful beaches, clear waters, snorkeling,
+                        and relaxing island adventures.
+                    </p>
+                    <a href="booking.html" class="btn">Plan Your Trip</a>
+                </div>
+            </div>
+
+            <!-- Loboc River -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80"
+                    alt="Green river and tropical scenery">
+
+                <div class="destination-info">
+                    <h3>Loboc River</h3>
+                    <p>
+                        Experience the peaceful beauty of Loboc River
+                        surrounded by lush tropical greenery.
+                    </p>
+                    <a href="booking.html" class="btn">Plan Your Trip</a>
+                </div>
+            </div>
+
+            <!-- Tarsier Sanctuary -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1459262838948-3e2de6c1ec80?auto=format&fit=crop&w=900&q=80"
+                    alt="Small animal in a forest">
+
+                <div class="destination-info">
+                    <h3>Philippine Tarsier Sanctuary</h3>
+                    <p>
+                        Discover the tiny Philippine tarsier and learn
+                        about the importance of wildlife conservation.
+                    </p>
+                    <a href="booking.html" class="btn">Plan Your Trip</a>
+                </div>
+            </div>
+
+            <!-- Bilar Man-Made Forest -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80"
+                    alt="Tall green forest trees">
+
+                <div class="destination-info">
+                    <h3>Bilar Man-Made Forest</h3>
+                    <p>
+                        Take beautiful photos and enjoy the cool atmosphere
+                        of this famous mahogany forest.
+                    </p>
+                    <a href="booking.html" class="btn">Plan Your Trip</a>
+                </div>
+            </div>
+
+            <!-- Balicasag Island -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80"
+                    alt="Clear tropical ocean">
+
+                <div class="destination-info">
+                    <h3>Balicasag Island</h3>
+                    <p>
+                        Explore marine life, colorful coral reefs, and
+                        clear waters through island-hopping adventures.
+                    </p>
+                    <a href="booking.html" class="btn">Plan Your Trip</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="travel-cta">
+        <h2>Ready for Your Bohol Adventure?</h2>
+        <p>
+            Let BOHOL RC GUMZ help make your trip comfortable and memorable.
+        </p>
+        <a href="booking.html" class="btn">Book Your Trip Now</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 BOHOL RC GUMZ Boat and Car Rental. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
