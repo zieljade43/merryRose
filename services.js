@@ -34,10 +34,9 @@ onSnapshot(collection(db, "products"), (snapshot) => {
         );
 
         const imageUrl = safeImageURL(product.imageUrl);
-
-        const price = escapeHTML(
-            product.price ? String(product.price) : "Contact for price"
-        );
+        const price = product.price !== undefined && product.price !== null
+            ? "₱" + Number(product.price).toLocaleString("en-PH")
+            : "Contact for price";
 
         const card = document.createElement("div");
 
