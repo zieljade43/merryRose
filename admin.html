@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Owner Dashboard | BOHOL RC GUMZ</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- LOGIN SECTION -->
+    <section class="login-section" id="loginSection">
+
+        <div class="login-card">
+
+            <div class="login-logo">🚤</div>
+
+            <h1>BOHOL RC GUMZ</h1>
+
+            <p class="login-subtitle">Owner Administration</p>
+
+            <h2>Welcome Back!</h2>
+
+            <p>Log in to manage your rental services.</p>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <button type="submit" id="loginButton">
+                    Login to Dashboard
+                </button>
+
+                <p id="loginMessage" class="message"></p>
+
+            </form>
+
+            <a href="index.html" class="back-link">
+                ← Back to Website
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD SECTION -->
+    <section class="dashboard" id="dashboardSection" hidden>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+                🚤 BOHOL RC GUMZ
+            </div>
+
+            <p class="sidebar-label">OWNER MENU</p>
+
+            <a href="#overview" class="sidebar-link active">
+                🏠 Dashboard
+            </a>
+
+            <a href="#products" class="sidebar-link">
+                📦 Manage Services
+            </a>
+
+            <a href="index.html" class="sidebar-link">
+                🌐 View Website
+            </a>
+
+            <button id="logoutButton" class="logout-button">
+                🚪 Logout
+            </button>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="dashboard-header">
+
+                <div>
+                    <p class="welcome-text">OWNER PANEL</p>
+                    <h1>Dashboard Overview</h1>
+                </div>
+
+                <div class="owner-profile">
+                    <span>👤</span>
+                    <div>
+                        <strong>Business Owner</strong>
+                        <small>Administrator</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- OVERVIEW -->
+            <section id="overview">
+
+                <div class="welcome-banner">
+
+                    <div>
+                        <h2>Welcome to Your Dashboard!</h2>
+
+                        <p>
+                            Manage your boat and car rental services
+                            easily from one place.
+                        </p>
+                    </div>
+
+                    <span class="banner-icon">🌊</span>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="stats-container">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">📦</div>
+                        <p>Total Services</p>
+                        <h2 id="totalProducts">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🚤</div>
+                        <p>Boat Rentals</p>
+                        <h2 id="totalBoats">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">🚗</div>
+                        <p>Car Rentals</p>
+                        <h2 id="totalCars">0</h2>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRODUCT MANAGEMENT -->
+            <section class="product-section" id="products">
+
+                <div class="section-title">
+
+                    <div>
+                        <p class="welcome-text">PRODUCT MANAGEMENT</p>
+                        <h2>Manage Rental Services</h2>
+                    </div>
+
+                    <button id="addProductButton" class="add-button">
+                        + Add New Service
+                    </button>
+
+                </div>
+
+
+                <!-- ADD / EDIT PRODUCT FORM -->
+                <div class="product-form-card" id="productFormCard" hidden>
+
+                    <div class="form-header">
+
+                        <h3 id="formTitle">Add New Service</h3>
+
+                        <button type="button" id="closeFormButton" class="close-button" aria-label="Close form">
+                            ✕
+                        </button>
+
+                    </div>
+
+
+                    <form id="productForm">
+
+                        <input type="hidden" id="productId">
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label for="productName">
+                                    Service Name
+                                </label>
+
+                                <input type="text" id="productName" placeholder="Example: Island Hopping Boat" required>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="productType">
+                                    Service Type
+                                </label>
+
+                                <select id="productType" required>
+                                    <option value="">Select Type</option>
+                                    <option value="Boat Rental">Boat Rental</option>
+                                    <option value="Car Rental">Car Rental</option>
+                                    <option value="Other Service">Other Service</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group full-width">
+                                <label for="productDescription">
+                                    Description
+                                </label>
+
+                                <textarea id="productDescription" rows="4"
+                                    placeholder="Write the service description..." required></textarea>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="productPrice">
+                                    Price
+                                </label>
+
+                                <input type="text" id="productPrice" placeholder="Example: ₱3,500" required>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="productImage">
+                                    Upload Product Picture
+                                </label>
+
+                                <input type="file" id="productImage" accept="image/*">
+
+                                <small>
+                                    Maximum image size: 5 MB.
+                                    Leave empty when keeping the existing picture.
+                                </small>
+                            </div>
+
+                        </div>
+
+
+                        <!-- IMAGE PREVIEW -->
+                        <div class="image-preview-container">
+
+                            <p>Image Preview</p>
+
+                            <img id="imagePreview" src="https://placehold.co/300x200/eaf8fc/164863?text=Product+Image"
+                                alt="Product preview">
+
+                        </div>
+
+
+                        <div class="form-actions">
+
+                            <button type="submit" id="saveProductButton">
+                                Save Service
+                            </button>
+
+                            <button type="button" id="cancelButton" class="cancel-button">
+                                Cancel
+                            </button>
+
+                        </div>
+
+                        <p id="productMessage" class="message"></p>
+
+                    </form>
+
+                </div>
+
+
+                <!-- PRODUCT TABLE -->
+                <div class="table-card">
+
+                    <div class="table-header">
+                        <h3>Your Rental Listings</h3>
+                        <p>Manage the services displayed on your website.</p>
+                    </div>
+
+                    <div class="table-responsive">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>Picture</th>
+                                    <th>Service Name</th>
+                                    <th>Type</th>
+                                    <th>Price</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="productTableBody">
+
+                                <tr>
+                                    <td colspan="5">
+                                        Loading services...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer class="dashboard-footer">
+                © 2026 BOHOL RC GUMZ Boat and Car Rental
+            </footer>
+
+        </main>
+
+    </section>
+
+
+    <!-- ADMIN JAVASCRIPT -->
+    <script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
