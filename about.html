@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | BOHOL RC GUMZ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .about-hero {
+            background: linear-gradient(rgba(15, 55, 80, .65), rgba(15, 55, 80, .65)),
+                url("https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            min-height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 60px 20px;
+        }
+
+        .about-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .about-section {
+            padding: 70px 8%;
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+        }
+
+        .about-text h2 {
+            color: #164863;
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            line-height: 1.8;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .mission-vision {
+            background: #eaf8fc;
+            padding: 60px 8%;
+        }
+
+        .mv-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .mv-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .06);
+        }
+
+        .mv-card h3 {
+            color: #164863;
+            margin-bottom: 15px;
+        }
+
+        .why-section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .why-section h2 {
+            color: #164863;
+            margin-bottom: 30px;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .why-card {
+            padding: 25px;
+            background: #f3fbfe;
+            border-radius: 15px;
+        }
+
+        .why-card h3 {
+            color: #164863;
+            margin: 12px 0;
+        }
+
+        @media (max-width: 768px) {
+
+            .about-container,
+            .mv-container,
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html" class="logo">BOHOL RC GUMZ<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="about-hero">
+        <div>
+            <h1>About BOHOL RC GUMZ</h1>
+            <p>Your trusted partner for exploring the beautiful island of Bohol.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT CONTENT -->
+    <section class="about-section">
+        <div class="about-container">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1000&q=80"
+                    alt="Beautiful travel destination">
+            </div>
+
+            <div class="about-text">
+                <h2>Who We Are</h2>
+
+
+                <div class="about-text">
+                    <h2>Who We Are</h2>
+
+                    <p>
+                        BOHOL RC GUMZ Boat and Car Rental provides reliable
+                        boat and car rental services for island tours,
+                        vacations, and transportation needs in Bohol.
+                    </p>
+
+                    <p>
+                        We are committed to comfort, safety, and excellent
+                        customer service. Our goal is to make every journey
+                        convenient, enjoyable, and memorable for our customers.
+                    </p>
+
+                    <p>
+                        Whether you are exploring beautiful islands, visiting
+                        tourist destinations, or traveling with family and friends,
+                        we are here to help make your Bohol adventure special.
+                    </p>
+
+                    <a href="services.html" class="btn">Explore Our Services</a>
+                </div>
+
+            </div>
+    </section>
+
+    <!-- MISSION AND VISION -->
+    <section class="mission-vision">
+        <div class="mv-container">
+
+            <div class="mv-card">
+                <h3>Our Mission</h3>
+                <p>
+                    To provide convenient, reliable, and customer-friendly
+                    boat and car rental services that help visitors enjoy
+                    safe and memorable experiences in Bohol.
+                </p>
+            </div>
+
+            <div class="mv-card">
+                <h3>Our Vision</h3>
+                <p>
+                    To become a trusted rental service provider in Bohol,
+                    known for quality service, customer satisfaction, and
+                    unforgettable travel experiences.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section">
+        <h2>Why Choose Us?</h2>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <h3>🚗 Convenient Travel</h3>
+                <p>
+                    Find rental options that make exploring Bohol easier
+                    and more comfortable.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>🚤 Island Adventures</h3>
+                <p>
+                    Enjoy boat rental options for exciting island
+                    experiences and adventures.
+                </p>
+            </div>
+
+            <div class="why-card">
+                <h3>💙 Customer Service</h3>
+                <p>
+                    We aim to make every customer's booking and travel
+                    experience smooth and enjoyable.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 BOHOL RC GUMZ Boat and Car Rental. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
