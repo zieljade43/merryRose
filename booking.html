@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Now | BOHOL RC GUMZ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .booking-hero {
+            background: linear-gradient(rgba(15, 55, 80, .65), rgba(15, 55, 80, .65)),
+                url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            min-height: 280px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .booking-hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+        }
+
+        .booking-section {
+            padding: 60px 8%;
+            background: #f5fbfe;
+        }
+
+        .booking-container {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+        }
+
+        .booking-container h2 {
+            color: #164863;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .booking-description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #164863;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #c7e5f1;
+            border-radius: 8px;
+            font: inherit;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #168aad;
+        }
+
+        .form-group textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .booking-submit {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            font: inherit;
+            margin-top: 10px;
+        }
+
+        .booking-note {
+            text-align: center;
+            color: #666;
+            font-size: .9rem;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .booking-container {
+                padding: 22px;
+            }
+
+            .booking-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html" class="logo">BOHOL RC GUMZ<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="booking-hero">
+        <div>
+            <h1>Book Your Adventure!</h1>
+            <p>Let's make your Bohol trip unforgettable.</p>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="booking-section">
+        <div class="booking-container">
+
+            <h2>Rental Booking Form</h2>
+            <p class="booking-description">
+                Fill out the form below to send your booking request.
+            </p>
+
+            <form id="bookingForm">
+
+                <div class="form-group">
+                    <label for="customerName">Full Name *</label>
+                    <input type="text" id="customerName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="customerPhone">Contact Number *</label>
+                        <input type="tel" id="customerPhone" placeholder="09XXXXXXXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerEmail">Email Address *</label>
+                        <input type="email" id="customerEmail" placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="rentalType">Rental Type *</label>
+                    <select id="rentalType" required>
+                        <option value="">Select rental type</option>
+                        <option value="Boat Rental">Boat Rental</option>
+                        <option value="Car Rental">Car Rental</option>
+                        <option value="Both Boat and Car Rental">
+                            Both Boat and Car Rental
+                        </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="rentalItem">Preferred Boat or Car</label>
+                    <input type="text" id="rentalItem" placeholder="Enter preferred vehicle or boat (optional)">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="bookingDate">Rental Date *</label>
+                        <input type="date" id="bookingDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="returnDate">Return Date</label>
+                        <input type="date" id="returnDate">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="passengers">Number of Passengers *</label>
+                        <input type="number" id="passengers" min="1" max="100" placeholder="Enter number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="destination">Destination</label>
+                        <input type="text" id="destination" placeholder="Where do you want to go?">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="requests">Additional Requests</label>
+                    <textarea id="requests" placeholder="Write your special requests here..."></textarea>
+                </div>
+
+                <button type="submit" class="btn booking-submit">
+                    Submit Booking Request
+                </button>
+
+                <p class="booking-note">
+                    Your booking is a request only. The owner must confirm
+                    availability and pricing before your rental is finalized.
+                </p>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 BOHOL RC GUMZ Boat and Car Rental. All Rights Reserved.</p>
+        <p>Contact: 09151934947 | +63 930 136 5347</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        // Set the earliest rental date to today
+        const bookingDate = document.getElementById("bookingDate");
+        const returnDate = document.getElementById("returnDate");
+
+        const today = new Date();
+        const localToday = new Date(
+            today.getTime() - today.getTimezoneOffset() * 60000
+        ).toISOString().split("T")[0];
+
+        bookingDate.min = localToday;
+        returnDate.min = localToday;
+
+        bookingDate.addEventListener("change", function () {
+            returnDate.min = bookingDate.value;
+
+            if (returnDate.value && returnDate.value < bookingDate.value) {
+                returnDate.value = "";
+            }
+        });
+
+        // Send booking request through the customer's email application
+        document.getElementById("bookingForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("customerName").value.trim();
+            const phone = document.getElementById("customerPhone").value.trim();
+            const email = document.getElementById("customerEmail").value.trim();
+            const rental = document.getElementById("rentalType").value;
+            const item = document.getElementById("rentalItem").value.trim();
+            const date = bookingDate.value;
+            const returnDateValue = returnDate.value;
+            const passengers = document.getElementById("passengers").value;
+            const destination = document.getElementById("destination").value.trim();
+            const requests = document.getElementById("requests").value.trim();
+
+            if (returnDateValue && returnDateValue < date) {
+                alert("Return date cannot be earlier than rental date.");
+                return;
+            }
+
+            const subject = encodeURIComponent("New Rental Booking Request - " + name);
+
+            const body = encodeURIComponent(
+                "BOHOL RC GUMZ BOOKING REQUEST\n\n" +
+                "Customer Name: " + name + "\n" +
+                "Contact Number: " + phone + "\n" +
+                "Email: " + email + "\n" +
+                "Rental Type: " + rental + "\n" +
+                "Preferred Boat/Car: " + (item || "Not specified") + "\n" +
+                "Rental Date: " + date + "\n" +
+                "Return Date: " + (returnDateValue || "Not specified") + "\n" +
+                "Number of Passengers: " + passengers + "\n" +
+                "Destination: " + (destination || "Not specified") + "\n" +
+                "Additional Requests: " + (requests || "None")
+            );
+
+            window.location.href =
+                "mailto:clemenamaryrose7@gmail.com?subject=" +
+                subject + "&body=" + body;
+        });
+    </script>
+
+</body>
+
+</html>
