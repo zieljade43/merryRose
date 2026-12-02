@@ -233,50 +233,56 @@
 
                                 <input type="text" id="productPrice" placeholder="Example: ₱3,500" required>
                             </div>
-
-
+                            <label for="productImage">Service Image URL</label>
+                            <!-- SERVICE IMAGE -->
                             <div class="form-group">
-                                <label for="productImage">
-                                    Upload Product Picture
-                                </label>
+                                <label for="productImage">Service Image URL</label>
 
-                                <input type="file" id="productImage" accept="image/*">
+                                <input type="url" id="productImage" placeholder="Paste your image URL here">
 
-                                <small>
-                                    Maximum image size: 5 MB.
-                                    Leave empty when keeping the existing picture.
-                                </small>
+                                <!-- IMAGE PREVIEW -->
+                                <img id="imagePreview"
+                                    src="https://placehold.co/300x200/eaf8fc/164863?text=Rental+Service&utm_source=chatgpt.com"
+                                    alt="Service image preview"
+                                    style="width: 200px; margin-top: 10px; border-radius: 10px;">
                             </div>
 
+
+                            <small>
+                                Maximum image size: 5 MB.
+                                Leave empty when keeping the existing picture.
+                            </small>
                         </div>
 
-
-                        <!-- IMAGE PREVIEW -->
-                        <div class="image-preview-container">
-
-                            <p>Image Preview</p>
-
-                            <img id="imagePreview" src="https://placehold.co/300x200/eaf8fc/164863?text=Product+Image"
-                                alt="Product preview">
-
-                        </div>
+                </div>
 
 
-                        <div class="form-actions">
+                <!-- IMAGE PREVIEW -->
+                <div class="image-preview-container">
 
-                            <button type="submit" id="saveProductButton">
-                                Save Service
-                            </button>
+                    <p>Image Preview</p>
 
-                            <button type="button" id="cancelButton" class="cancel-button">
-                                Cancel
-                            </button>
+                    <img id="imagePreview" src="https://placehold.co/300x200/eaf8fc/164863?text=Product+Image"
+                        alt="Product preview">
 
-                        </div>
+                </div>
 
-                        <p id="productMessage" class="message"></p>
 
-                    </form>
+                <div class="form-actions">
+
+                    <button type="submit" id="saveProductButton">
+                        Save Service
+                    </button>
+
+                    <button type="button" id="cancelButton" class="cancel-button">
+                        Cancel
+                    </button>
+
+                </div>
+
+                <p id="productMessage" class="message"></p>
+
+                </form>
 
                 </div>
 
