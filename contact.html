@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | BOHOL RC GUMZ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-hero {
+            background: linear-gradient(rgba(15, 55, 80, .65), rgba(15, 55, 80, .65)),
+                url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+            background-size: cover;
+            background-position: center;
+            min-height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        .contact-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 12px;
+        }
+
+        .contact-section {
+            padding: 70px 8%;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 35px;
+        }
+
+        .contact-info,
+        .contact-form {
+            background: #f3fbfe;
+            padding: 30px;
+            border-radius: 16px;
+        }
+
+        .contact-info h2,
+        .contact-form h2 {
+            color: #164863;
+            margin-bottom: 22px;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+        }
+
+        .info-item h3 {
+            color: #164863;
+            margin-bottom: 8px;
+        }
+
+        .info-item p,
+        .info-item a {
+            color: #555;
+            line-height: 1.7;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .info-item a:hover {
+            color: #168aad;
+        }
+
+        .contact-form label {
+            display: block;
+            margin: 13px 0 7px;
+            color: #164863;
+            font-weight: 600;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #c7e5f1;
+            border-radius: 8px;
+            outline: none;
+            font: inherit;
+        }
+
+        .contact-form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #168aad;
+        }
+
+        .contact-form button {
+            margin-top: 18px;
+            border: none;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        .map-section {
+            padding: 0 8% 60px;
+        }
+
+        .map-section h2 {
+            color: #164863;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .map-section iframe {
+            width: 100%;
+            height: 350px;
+            border: 0;
+            border-radius: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <a href="index.html" class="logo">BOHOL RC GUMZ<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn">Book Now</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div>
+            <h1>Contact Us</h1>
+            <p>We are happy to assist you with your Bohol adventure!</p>
+        </div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="contact-section">
+        <div class="contact-container">
+
+            <!-- BUSINESS INFORMATION -->
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+
+                <div class="info-item">
+                    <h3>📞 Contact Numbers</h3>
+                    <p>
+                        <a href="tel:09151934947">0915 193 4947</a><br>
+                        <a href="tel:+639301365347">+63 930 136 5347</a>
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>📧 Email Address</h3>
+                    <p>
+                        <a href="mailto:clemenamaryrose7@gmail.com">
+                            clemenamaryrose7@gmail.com
+                        </a>
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>📍 Business Address</h3>
+                    <p>
+                        Purok 2, Danao,<br>
+                        Panglao, Bohol, Philippines
+                    </p>
+                </div>
+
+                <div class="info-item">
+                    <h3>💙 Business</h3>
+                    <p>BOHOL RC GUMZ Boat and Car Rental</p>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=Purok+2+Danao+Panglao+Bohol+Philippines"
+                    target="_blank" rel="noopener" class="btn">
+                    Get Directions
+                </a>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form">
+                <h2>Send Us an Inquiry</h2>
+
+                <form id="contactForm">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" placeholder="Write your inquiry here..." required></textarea>
+
+                    <button type="submit" class="btn">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="map-section">
+        <h2>Find Our Location</h2>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Danao%20Panglao%20Bohol%20Philippines&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+            title="BOHOL RC GUMZ business location">
+        </iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 BOHOL RC GUMZ Boat and Car Rental. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            const subject = encodeURIComponent("Website Inquiry - BOHOL RC GUMZ");
+            const body = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\nPhone: " + phone +
+                "\n\nMessage:\n" + message
+            );
+
+            window.location.href =
+                "mailto:clemenamaryrose7@gmail.com?subject=" +
+                subject + "&body=" + body;
+        });
+    </script>
+
+</body>
+
+</html>
